@@ -1,0 +1,2 @@
+# Zalkiova
+Python Zalkiova robota
